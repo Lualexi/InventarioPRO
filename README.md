@@ -1,0 +1,2 @@
+# InventarioPRO
+React + typescript
